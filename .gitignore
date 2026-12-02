@@ -1,0 +1,17 @@
+# Build output
+*.exe
+*.test
+*.zip
+/dist/
+/coverage.out
+# Local data and credentials
+config.json
+state.json
+*.tmp
+.env
+.env.*
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

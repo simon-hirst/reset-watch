@@ -1,0 +1,19 @@
+# Manual Windows smoke test
+
+Run on Windows 11 x64 before publishing a release. These are manual checks, not claims that the GUI has already been tested.
+
+- [ ] Launch the EXE from a normal user account; verify the window and controls display correctly.
+- [ ] Confirm initial sync populates both reset histories and source status without sending historical alerts (expiry reminders may still be sent).
+- [ ] Upgrade an existing installation, refresh several times and restart; verify previously seen news is not replayed, including headline edits.
+- [ ] Select events, use filters, and open an original announcement in the browser.
+- [ ] Verify the current Codex schedule and news source data against their websites.
+- [ ] Change settings, save, restart and verify the saved values persist.
+- [ ] Use Send test alert for desktop notifications; allow notifications and disable Do Not Disturb if necessary.
+- [ ] Subscribe to a private random ntfy topic, enable phone delivery, and verify the test alert and link on the phone.
+- [ ] Close the window, restore it from the tray, test Refresh now, then quit completely.
+- [ ] Enable startup, sign out and back in, verify tray startup, then disable startup and verify removal.
+- [ ] Disconnect the network, confirm source errors are displayed and cached history remains; reconnect and refresh.
+- [ ] Check display scaling (100%, 125%, 150%) and minimum window size.
+- [ ] Verify the released ZIP checksum and extract/launch the release binary independently.
+
+Do not include your ntfy topic or local configuration in screenshots or logs.
