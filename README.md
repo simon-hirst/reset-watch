@@ -1,14 +1,14 @@
 # ResetWatch
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/simon-hirst/resetwatch/releases/latest)
-[![GitHub Release](https://img.shields.io/github/v/release/simon-hirst/resetwatch?style=for-the-badge)](https://github.com/simon-hirst/resetwatch/releases/latest)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/simon-hirst/reset-watch/releases/latest)
+[![GitHub Release](https://img.shields.io/github/v/release/simon-hirst/reset-watch?style=for-the-badge)](https://github.com/simon-hirst/reset-watch/releases/latest)
 
-[![Downloads](https://img.shields.io/github/downloads/simon-hirst/resetwatch/total)](https://github.com/simon-hirst/resetwatch/releases)
-[![CI](https://github.com/simon-hirst/resetwatch/actions/workflows/ci.yml/badge.svg)](https://github.com/simon-hirst/resetwatch/actions/workflows/ci.yml)
-[![License](https://img.shields.io/github/license/simon-hirst/resetwatch)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/simon-hirst/resetwatch)](https://github.com/simon-hirst/resetwatch/stargazers)
+[![Downloads](https://img.shields.io/github/downloads/simon-hirst/reset-watch/total)](https://github.com/simon-hirst/reset-watch/releases)
+[![CI](https://github.com/simon-hirst/reset-watch/actions/workflows/ci.yml/badge.svg)](https://github.com/simon-hirst/reset-watch/actions/workflows/ci.yml)
+[![License](https://img.shields.io/github/license/simon-hirst/reset-watch)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/simon-hirst/reset-watch)](https://github.com/simon-hirst/reset-watch/stargazers)
 [![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)](https://go.dev/)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2011-blue)](https://github.com/simon-hirst/resetwatch/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2011-blue)](https://github.com/simon-hirst/reset-watch/releases/latest)
 
 **Never miss another Codex or Claude usage reset.**
 
@@ -47,9 +47,9 @@ Built with Go and the native Windows API, ResetWatch runs quietly in your system
 
 ### Windows 11 (64-bit)
 
-[![Download ResetWatch](https://img.shields.io/badge/Download_ResetWatch-Latest_Release-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/simon-hirst/resetwatch/releases/latest)
+[![Download ResetWatch](https://img.shields.io/badge/Download_ResetWatch-Latest_Release-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/simon-hirst/reset-watch/releases/latest)
 
-Alternatively, browse [all releases](https://github.com/simon-hirst/resetwatch/releases).
+Alternatively, browse [all releases](https://github.com/simon-hirst/reset-watch/releases).
 
 ### Installation
 
@@ -162,7 +162,7 @@ Configurable options include:
 
 The default polling interval is five minutes.
 
-Please avoid unnecessarily frequent polling. The reset trackers are independently operated services. Maintainers of the upstream trackers are welcome to raise an [issue](https://github.com/simon-hirst/resetwatch/issues) if they have requests regarding API usage, attribution or polling frequency.
+Please avoid unnecessarily frequent polling. The reset trackers are independently operated services. Maintainers of the upstream trackers are welcome to raise an [issue](https://github.com/simon-hirst/reset-watch/issues) if they have requests regarding API usage, attribution or polling frequency.
 
 ## Data sources
 
@@ -239,7 +239,7 @@ Do not publicly share your configuration file without removing your ntfy topic.
 
 To update ResetWatch:
 
-1. Download the latest version from [GitHub Releases](https://github.com/simon-hirst/resetwatch/releases/latest).
+1. Download the latest version from [GitHub Releases](https://github.com/simon-hirst/reset-watch/releases/latest).
 2. Completely exit your existing ResetWatch instance using the system tray menu.
 3. Extract the new archive.
 4. Replace your existing `ResetWatch.exe`.
@@ -287,7 +287,7 @@ Make sure you are running the latest version of ResetWatch.
 
 Version 1.0.2 introduced improved news deduplication, including normalised article URLs and protection against repeated notifications caused by edited headlines.
 
-If the issue persists, please [open a bug report](https://github.com/simon-hirst/resetwatch/issues/new).
+If the issue persists, please [open a bug report](https://github.com/simon-hirst/reset-watch/issues/new).
 
 ## Building from source
 
@@ -304,8 +304,8 @@ There are no external Go dependencies.
 ### Clone the repository
 
 ```bash
-git clone https://github.com/simon-hirst/resetwatch.git
-cd resetwatch
+git clone https://github.com/simon-hirst/reset-watch.git
+cd reset-watch
 ```
 
 ### Run the tests
@@ -333,7 +333,7 @@ The resulting executable is standalone and does not require Go to be installed o
 ## Project structure
 
 ```text
-resetwatch/
+reset-watch/
 ├── .github/
 │   ├── ISSUE_TEMPLATE/
 │   ├── workflows/
@@ -403,7 +403,7 @@ Potential future improvements include:
 - [ ] macOS support
 - [ ] Additional AI providers
 
-Have an idea? Feel free to [open a feature request](https://github.com/simon-hirst/resetwatch/issues/new).
+Have an idea? Feel free to [open a feature request](https://github.com/simon-hirst/reset-watch/issues/new).
 
 ## Contributing
 
@@ -463,6 +463,6 @@ ResetWatch is completely free and open source.
 
 **If you find ResetWatch useful, consider giving the repository a star!**
 
-[![Star on GitHub](https://img.shields.io/badge/Star_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/simon-hirst/resetwatch)
-[![Report a Bug](https://img.shields.io/badge/Report_a_Bug-red?style=for-the-badge&logo=github&logoColor=white)](https://github.com/simon-hirst/resetwatch/issues/new)
-[![Download](https://img.shields.io/badge/Download_ResetWatch-blue?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/simon-hirst/resetwatch/releases/latest)
+[![Star on GitHub](https://img.shields.io/badge/Star_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/simon-hirst/reset-watch)
+[![Report a Bug](https://img.shields.io/badge/Report_a_Bug-red?style=for-the-badge&logo=github&logoColor=white)](https://github.com/simon-hirst/reset-watch/issues/new)
+[![Download](https://img.shields.io/badge/Download_ResetWatch-blue?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/simon-hirst/reset-watch/releases/latest)
