@@ -18,6 +18,12 @@ Receive notifications directly on your desktop or phone without having to consta
 
 Built with Go and the native Windows API, ResetWatch runs quietly in your system tray with no external runtime dependencies.
 
+> **Powered by independent community projects.**
+>
+> ResetWatch uses public reset data provided by [Codex Resets](https://codex-resets.com/) and [Claude Resets](https://claude-resets.com/).
+>
+> The Claude Resets catalog, summaries and monthly counts are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please support both independent trackers, whose work makes ResetWatch possible.
+
 ## Features
 
 - **Usage reset alerts** — Get notified when public Codex or Claude usage resets are announced.
@@ -156,7 +162,7 @@ Configurable options include:
 
 The default polling interval is five minutes.
 
-Please avoid unnecessarily frequent polling. The reset trackers are independently operated services.
+Please avoid unnecessarily frequent polling. The reset trackers are independently operated services. Maintainers of the upstream trackers are welcome to raise an [issue](https://github.com/simon-hirst/resetwatch/issues) if they have requests regarding API usage, attribution or polling frequency.
 
 ## Data sources
 
@@ -167,7 +173,7 @@ ResetWatch uses the following public data sources:
 | [Codex Resets](https://codex-resets.com/) | Codex usage resets and banked resets |
 | [Claude Resets](https://claude-resets.com/?lang=en) | Claude resets, banked resets and limit changes |
 | [OpenAI News](https://openai.com/news/) | OpenAI news and announcements |
-| [Anthropic News](https://www.anthropic.com/news) | Anthropic news and announcements |
+| [Anthropic News](https://www.anthropic.com/news) | Company news and announcements |
 
 Public JSON APIs are used for reset history wherever available.
 
@@ -178,7 +184,7 @@ Public JSON APIs are used for reset history wherever available.
 | Codex Resets API | `https://codex-resets.com/api/v1/resets` |
 | Claude Resets API | `https://claude-resets.com/api/resets` |
 | OpenAI RSS | `https://openai.com/news/rss.xml` |
-| Anthropic RSS | Community-maintained RSS mirror |
+| Anthropic RSS | [Community-maintained RSS mirror](https://raw.githubusercontent.com/alan-turing-institute/ai-rss-feeds/refs/heads/main/feeds/anthropic-news.xml) |
 
 The Anthropic RSS feed is provided by the [Alan Turing Institute's AI RSS Feeds project](https://github.com/alan-turing-institute/ai-rss-feeds).
 
@@ -186,7 +192,16 @@ Upcoming Codex reset detection uses best-effort parsing of the tracker homepage 
 
 Banked reset expiry reminders are generated approximately 24 hours and one hour before expiry when an expiry timestamp is publicly available.
 
-ResetWatch is dependent on the availability and accuracy of these third-party sources. Announcements may be delayed, incomplete or applicable only to specific subscription plans.
+ResetWatch is dependent on the availability and accuracy of these third-party sources. Announcements may be delayed, incomplete or applicable only to specific subscription plans. Some Claude Resets entries are provisional and may be corrected or withdrawn. Always refer to the original announcement for eligibility and expiry details.
+
+### Data attribution and licensing
+
+- **Codex reset data:** Provided by [Codex Resets](https://codex-resets.com/).
+- **Claude reset data:** Provided by [Claude Resets](https://claude-resets.com/). Its catalog, summaries and monthly counts are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See the [upstream dataset documentation](https://claude-resets.com/llms.txt) and [full catalog](https://claude-resets.com/data/resets.json).
+- ResetWatch parses, normalises, categorises and reformats upstream data for display and notifications, and generates local reminder events from published expiry dates. These transformations are made by ResetWatch, not the upstream maintainers.
+- Text quoted from original announcements remains subject to the rights of its authors. Codex rows in the Claude Resets catalog originate from Codex Resets. The CC BY 4.0 licence does not necessarily cover that third-party content.
+
+The MIT licence for ResetWatch applies to its own software, not to third-party data, announcements or services. Attribution does not imply endorsement by either tracker.
 
 ## Privacy
 
@@ -412,13 +427,15 @@ See [CHANGELOG.md](CHANGELOG.md) for a history of changes, improvements and bug 
 
 ## Acknowledgements
 
-ResetWatch would not be possible without the projects and services that make its data available.
+ResetWatch would not be possible without the projects and services that make its data available. Special thanks to the independent maintainers of both reset trackers for collecting, organising and publishing this information.
 
-- [Codex Resets](https://codex-resets.com/)
-- [Claude Resets](https://claude-resets.com/)
-- [ntfy](https://ntfy.sh/)
-- [Alan Turing Institute — AI RSS Feeds](https://github.com/alan-turing-institute/ai-rss-feeds)
-- [Go](https://go.dev/)
+- [Codex Resets](https://codex-resets.com/) — Codex reset history and public API.
+- [Claude Resets](https://claude-resets.com/) — Claude reset history, public API and [CC BY 4.0 dataset](https://claude-resets.com/data/resets.json).
+- [ntfy](https://ntfy.sh/) — Optional mobile push notifications.
+- [Alan Turing Institute — AI RSS Feeds](https://github.com/alan-turing-institute/ai-rss-feeds) — Anthropic news feed.
+- [Go](https://go.dev/) — The programming language behind ResetWatch.
+
+If you find ResetWatch useful, please also visit and support the upstream reset trackers.
 
 ## Disclaimer
 
@@ -434,9 +451,11 @@ All third-party trademarks belong to their respective owners.
 
 ## Licence
 
-ResetWatch is released under the [MIT Licence](LICENSE).
+ResetWatch's own source code is released under the [MIT Licence](LICENSE).
 
 You are free to use, modify and redistribute the application in accordance with the licence.
+
+Third-party data and content retain their respective licences and rights. See [Data attribution and licensing](#data-attribution-and-licensing) for details.
 
 ResetWatch is completely free and open source.
 
